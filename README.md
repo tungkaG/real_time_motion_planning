@@ -1,6 +1,6 @@
 # Frenetix real time motion planning guide
 
-This repository provides an open-source reference implementation of a real-time trajectory planning module for autonomous vehicles. The system separates the main planning module and simulation environment and runs on dedicated embedded hardware using a real-time operating system (RTOS). It includes three primary components:
+This repository provides an open-source reference implementation of a real-time trajectory planning module for autonomous vehicles introduced in our paper: [Towards Safe Autonomous Driving: A Real-Time Motion Planning Algorithm on Embedded Hardware](https://arxiv.org/abs/2601.03904). The system separates the main planning module and simulation environment and runs on dedicated embedded hardware using a real-time operating system (RTOS). It includes three primary components:
 
 - **Frenetix-Motion-Planner**: Runs on a Linux PC (preferably x86, since using ARM computers leads to the user having to build some dependencies manually)
 - **actuation_packages & build.sh**: Runs on a Linux PC and acts as a communication bridge between the simulation environment and the embedded hardware.
